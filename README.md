@@ -4,9 +4,9 @@ Este repositorio es público a propósito: la app (Samsung Tizen y Android TV) l
 
 | Archivo | Para qué sirve | Link que usa la app |
 |---|---|---|
-| `channels.json` | Lista de canales (Samsung y Android) | https://raw.githubusercontent.com/FidelPintos/fidtv-live/main/channels.json |
-| `version.json` | Última versión del APK de Android | https://raw.githubusercontent.com/FidelPintos/fidtv-live/main/version.json |
-| `apk/FidTVLive-androidtv.apk` | El APK para Android TV / TV box | https://raw.githubusercontent.com/FidelPintos/fidtv-live/main/apk/FidTVLive-androidtv.apk |
+| `channels.json` | Lista de canales (Samsung y Android) | https://raw.githubusercontent.com/mrsolutionz/fidtv-live/main/channels.json |
+| `version.json` | Última versión del APK de Android | https://raw.githubusercontent.com/mrsolutionz/fidtv-live/main/version.json |
+| `apk/FidTVLive-androidtv.apk` | El APK para Android TV / TV box | https://raw.githubusercontent.com/mrsolutionz/fidtv-live/main/apk/FidTVLive-androidtv.apk |
 
 ## Cambiar los canales (no hace falta compilar nada)
 
@@ -39,7 +39,7 @@ GitHub puede tardar hasta ~5 minutos en servir el archivo nuevo.
    {
      "versionCode": 4,
      "versionName": "1.2.1",
-     "apkUrl": "https://raw.githubusercontent.com/FidelPintos/fidtv-live/main/apk/FidTVLive-androidtv.apk",
+     "apkUrl": "https://raw.githubusercontent.com/mrsolutionz/fidtv-live/main/apk/FidTVLive-androidtv.apk",
      "notes": "Qué cambió (se muestra en el aviso)"
    }
    ```
